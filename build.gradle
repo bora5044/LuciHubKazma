@@ -1,0 +1,32 @@
+plugins {
+    id 'java'
+}
+
+group = 'net.lucihub'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+    maven {
+        url = 'https://repo.papermc.io/repository/maven-public/'
+    }
+    maven {
+        url = 'https://jitpack.io'
+    }
+}
+
+dependencies {
+    // Paper 26.3 uses the new build-based version format.
+    compileOnly 'io.papermc.paper:paper-api:26.3.build.+'
+    compileOnly 'com.github.MilkBowl:VaultAPI:1.7'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+jar {
+    archiveBaseName = 'LuciHubKazma'
+}

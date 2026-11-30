@@ -1,0 +1,16 @@
+name: LuciHubKazma
+version: 1.0.0
+main: net.lucihub.kazma.LuciHubKazma
+api-version: '26.3'
+softdepend: [Vault, Essentials, AmethystTools]
+commands:
+  kazma:
+    description: LuciHub süreli 3x3 kazma mağazası
+    usage: /kazma
+permissions:
+  lucihubkazma.use:
+    description: Kazma mağazasını açar ve satın alma yapar
+    default: true
+  lucihubkazma.admin:
+    description: LuciHubKazma yönetim komutları
+    default: op

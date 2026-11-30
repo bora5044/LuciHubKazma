@@ -1,0 +1,56 @@
+# LuciHubKazma - mağaza ayarları
+menu-title: '<gradient:#A855F7:#E9D5FF><bold>✦ LUCIHUB KAZMA MAĞAZASI ✦</bold></gradient>'
+currency-symbol: '$'
+# Satın alınan kazmalar AmethystTools komutuyla verilir.
+# AmethystTools komut satırı formatı: amethysttools give <tier> pickaxe <oyuncu>
+products:
+  wooden:
+    enabled: true
+    name: '<#C18A5B>Tahta 3x3 Kazma'
+    price: 75000
+    duration-seconds: 14400
+    material: WOODEN_PICKAXE
+    slot: 10
+  stone:
+    enabled: true
+    name: '<#A0A0A0>Taş 3x3 Kazma'
+    price: 150000
+    duration-seconds: 14400
+    material: STONE_PICKAXE
+    slot: 11
+  iron:
+    enabled: true
+    name: '<#DADADA>Demir 3x3 Kazma'
+    price: 375000
+    duration-seconds: 28800
+    material: IRON_PICKAXE
+    slot: 12
+  golden:
+    enabled: true
+    name: '<#FFD700>Altın 3x3 Kazma'
+    price: 425000
+    duration-seconds: 14400
+    material: GOLDEN_PICKAXE
+    slot: 13
+  diamond:
+    enabled: true
+    name: '<#4EE1D8>Elmas 3x3 Kazma'
+    price: 500000
+    duration-seconds: 43200
+    material: DIAMOND_PICKAXE
+    slot: 14
+  netherite:
+    enabled: true
+    name: '<#B28AAE>Netherit 3x3 Kazma'
+    price: 750000
+    duration-seconds: 86400
+    material: NETHERITE_PICKAXE
+    slot: 15
+messages:
+  no-permission: '<red>Bu mağazayı kullanma yetkin yok.'
+  no-money: '<red>Yeterli paran yok. Gerekli tutar: <yellow>{price}$'
+  purchased: '<gradient:#A855F7:#E9D5FF>✦ LuciHub</gradient> <gray>Satın aldın: <white>{name}<gray> | Süre: <white>{duration}'
+  expired: '<gradient:#A855F7:#E9D5FF>✦ LuciHub</gradient> <red>3x3 kazmanın kullanım süresi doldu ve kazma silindi.'
+  inventory-full: '<red>Envanterinde en az bir boş yer açmalısın.'
+  purchase-error: '<red>Kazma verilemedi, paran iade edildi. Yetkiliye bildir.'
+  already-has-tool: '<red>Önce mevcut süreli kazmanı kullan veya süresinin dolmasını bekle.'
